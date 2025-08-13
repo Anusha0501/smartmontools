@@ -64,3 +64,4 @@
 
 # Build directories
 /build*/
+.vscode/
